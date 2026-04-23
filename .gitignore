@@ -1,0 +1,10 @@
+Builds/
+build/
+cmake-build*/
+bin/
+out/
+
+# macOS
+*.app
+*.dSYM
+*.DS_Store
