@@ -4,7 +4,15 @@ cmake-build*/
 bin/
 out/
 
+# Projucer
+JuceLibraryCode/
+
 # macOS
 *.app
 *.dSYM
 *.DS_Store
+
+# IDE
+.idea/
+.vs/
+.vscode/

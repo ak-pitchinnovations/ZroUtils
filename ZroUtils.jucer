@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="ZrUtil" name="ZroUtils" projectType="audioplug" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" companyName="ZROLOGIC"
+              companyWebsite="www.zrologic.com" pluginManufacturerCode="Zrol"
+              pluginCode="Zrch" pluginName="ZRO Chain" pluginDesc="ZRO Chain"
+              pluginFormats="buildAU,buildStandalone,buildVST3" pluginCharacteristicsValue=""
+              version="1.0.0" bundleIdentifier="com.zrologic.zrochain" cppLanguageStandard="17"
+              defines="JUCE_WEB_BROWSER=0&#10;JUCE_USE_CURL=0&#10;JUCE_VST3_CAN_REPLACE_VST2=0&#10;JUCE_DISPLAY_SPLASH_SCREEN=0">
+  <MAINGROUP id="ZrUtM0" name="ZroUtils">
+    <GROUP id="{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}" name="Source">
+      <FILE id="pProc0" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="pProc1" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+      <FILE id="pEdit0" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="pEdit1" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+      <GROUP id="{D1D2D3D4-D5D6-D7D8-D9DA-DBDCDDDEDF01}" name="DSP">
+        <FILE id="dPEng0" name="ProcessingEngine.cpp" compile="1" resource="0"
+              file="Source/DSP/ProcessingEngine.cpp"/>
+        <FILE id="dPEng1" name="ProcessingEngine.h" compile="0" resource="0"
+              file="Source/DSP/ProcessingEngine.h"/>
+        <FILE id="dCSVF0" name="CytomicSVF.h" compile="0" resource="0" file="Source/DSP/CytomicSVF.h"/>
+        <FILE id="dStut0" name="Stutterizer.h" compile="0" resource="0" file="Source/DSP/Stutterizer.h"/>
+        <FILE id="dComp0" name="Compressor.h" compile="0" resource="0" file="Source/DSP/Compressor.h"/>
+        <FILE id="dDist0" name="Distortion.h" compile="0" resource="0" file="Source/DSP/Distortion.h"/>
+      </GROUP>
+      <GROUP id="{U1U2U3U4-U5U6-U7U8-U9UA-UBUCUDUEUF01}" name="UI">
+        <FILE id="uWRen0" name="WaveformRenderer.cpp" compile="1" resource="0"
+              file="Source/UI/WaveformRenderer.cpp"/>
+        <FILE id="uWRen1" name="WaveformRenderer.h" compile="0" resource="0"
+              file="Source/UI/WaveformRenderer.h"/>
+        <FILE id="uABFf0" name="AudioBufferFifo.h" compile="0" resource="0"
+              file="Source/UI/AudioBufferFifo.h"/>
+      </GROUP>
+    </GROUP>
+    <GROUP id="{F1F2F3F4-F5F6-F7F8-F9FA-FBFCFDFEFF01}" name="Fonts">
+      <FILE id="fLaRg0" name="Lato-Regular.ttf" compile="0" resource="1"
+            file="Source/Fonts/Lato-Regular.ttf"/>
+      <FILE id="fLaBd0" name="Lato-Bold.ttf" compile="0" resource="1" file="Source/Fonts/Lato-Bold.ttf"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"
+               JUCE_WEB_BROWSER="0" JUCE_USE_CURL="0" JUCE_DISPLAY_SPLASH_SCREEN="0"/>
+  <EXPORTFORMATS>
+    <XCODE_MAC targetFolder="Builds/MacOSX" postbuildCommand="">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="ZroUtils" headerPath="../../Source"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="ZroUtils" headerPath="../../Source"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../JUCE/modules"/>
+      </MODULEPATHS>
+    </XCODE_MAC>
+    <VS2022 targetFolder="Builds/VisualStudio2022">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="ZroUtils" headerPath="../../Source"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="ZroUtils" headerPath="../../Source"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2022>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
